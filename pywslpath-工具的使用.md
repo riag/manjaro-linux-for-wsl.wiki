@@ -1,4 +1,5 @@
  pywslpath 工具是用于把 Windows 和 WSL Linux 的文件路径互相转换，具体使用看 [这里](https://github.com/riag/pywslpath)
+
 需要注意的是，pywslpath 工具必须定义 WSL_DISTRO_ROOTFS_DIR 环境变量，否则很多功能都不能使用, 建议使用[wsltty-launcher](https://github.com/riag/wsltty-launcher) 来启动 WSL Linux，因为 wsltty-launcher 会自动设置了这个环境变量
 
 manjaro-linux-for-wsl 基于这个工具提供了一些有用的 shell 函数，方便大家使用
