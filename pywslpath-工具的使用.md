@@ -54,6 +54,6 @@ manjaro-linux-for-wsl 基于这个工具提供了一些有用的 shell 函数，
 
 find-vscode 查找规则
 * 如果判断是否定义了 VSCODE_BIN 环境变量，如果定义了，就使用 VSCODE_BIN 环境变量
-* 如果能找到 `which code` 找到 code 的路径，就直接使用这个路径
+* 如果能通过 `which code` 命令找到 code 的路径，就直接使用这个路径
 * 判断 $LOCALAPPDATA/Programs/Microsoft VS Code/bin/code 这个路径是否有存在，如果存在就返回这个路径
 * 判断 $LOCALAPPDATA/Programs/Microsoft VS Code Insiders/bin/code 这个路径是否存在，如果存在就返回这个路径
