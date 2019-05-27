@@ -49,8 +49,8 @@ manjaro-linux-for-wsl 基于这个工具提供了一些有用的 shell 函数，
 
 ## vc/vcn 函数
 调用 Virtual Studio Code 工具打开文件或者目录, 该函数是通过 find-vscode 函数来获取 Virtual Studio Code 工具的路径
-vc 函数是在 Virtual Studio Code 的最后一个窗口打开文件或者目录
-vcn 函数是让 Virtual Studio Code 在一个新的窗口打开文件或者目录
+* vc 函数是在 Virtual Studio Code 的最后一个窗口打开文件或者目录
+* vcn 函数是让 Virtual Studio Code 在一个新的窗口打开文件或者目录
 
 find-vscode 查找规则
 * 如果判断是否定义了 VSCODE_BIN 环境变量，如果定义了，就使用 VSCODE_BIN 环境变量
